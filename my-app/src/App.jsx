@@ -56,19 +56,77 @@
 
 //context API
 
-import { MyContext } from './MyContext';
-import Parent from './Parent';
+// import { MyContext } from './MyContext';
+// import Parent from './Parent';
+
+// function App() {
+//   return (
+//     <MyContext.Provider 
+//       value={{ myname: "Venky", myage: 31, gender: "Male", company: "Microsoft", location: "Hyderabad" }}>
+//       <div className='border border-2 border-primary p-2 m-2'>
+//       <h1>MyContext Branch</h1>
+//       <Parent></Parent>
+//     </div>
+//     </MyContext.Provider>
+//   );
+// }
+
+// export default App;
+
+
+
+// useRef Hook and forwardRef
+
+// import React, { use } from 'react';
+// import { useState, useRef} from 'react';
+// import { useEffect } from 'react';
+// import Todolist from './Todolist';
+
+// function App() {
+//   // var [name, setName] = useState();
+//   // var aRef = useRef();
+//   // var bRef = useRef();
+  
+//   // function handleClick(){
+//   //   var x = aRef.current.value;
+//   //   bRef.current.innerText = x;
+    
+//   //   //document.getElementById("d2").innerText = x;
+//   // }
+//   // useEffect(() => {
+//   //   aRef.current.focus();
+//   // }, []);
+
+//   return (
+//     <div className='border border-2 border-primary p-2 m-2'>
+//       <h1>Master Branch</h1>
+//       <Todolist></Todolist>
+
+//       {/* <input type="text" ref={aRef}
+//         // onChange={(e) => 
+//         // setName(e.target.value)} 
+//         />
+//         <button onClick={() =>{handleClick()}}>Show Text</button>
+//       <h3>My Name is :: <span ref= {bRef}></span></h3> */}
+//     </div>
+//   )
+// }
+
+// export default App;
+
+//forwardRef
+
+import React from 'react';
+import A from './A';
 
 function App() {
   return (
-    <MyContext.Provider 
-      value={{ myname: "Venky", myage: 31, gender: "Male", company: "Microsoft", location: "Hyderabad" }}>
-      <div className='border border-2 border-primary p-2 m-2'>
-      <h1>MyContext Branch</h1>
-      <Parent></Parent>
+    <div className='border border-2 border-primary p-2 m-2'>
+      <h1>ForwardRef Component</h1>
+      <A></A>
     </div>
-    </MyContext.Provider>
-  );
+  )
 }
 
 export default App;
+
