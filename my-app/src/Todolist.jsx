@@ -1,3 +1,5 @@
+import React, { use, useState } from 'react';
+
 // import React from 'react';
 // import { alltodos } from './todos';
 // import { useReducer } from 'react';
@@ -48,3 +50,59 @@
 // }
 
 // export default React.memo(Todolist);
+
+
+//useRef -forwardRef
+// import { useRef } from 'react';
+// import { useEffect } from 'react';
+
+// function Todolist() {
+//     const [todos, setTodos] = useState([]);
+//     const [input, setInput] = useState('');
+//     const tref = useRef();
+//     const bref = useRef();
+
+//     const handleAddTodo = () => {
+//         if (input.trim() === '') return;
+//         setTodos([...todos, { id: Date.now(), title: input }]);
+//         setInput('');
+//     };
+
+//     function checkEnter(ev){
+//         if(ev.key === 'Enter'){
+//             bref.current.focus();
+//         }
+            
+//     }
+
+//     useEffect(() => {tref.current.focus();}, []);
+
+//     return (
+//         <div>
+//             <h1>Todolist</h1>
+//             <input
+//                 type="text"
+//                 value={input}
+//                 onChange={e => setInput(e.target.value)}
+//                 onKeyUp={(e)=>{checkEnter(e)}}
+//                 ref={tref}
+//             />
+//             <button onClick={handleAddTodo}
+//                 ref={bref}
+//             >
+//                 Add Todo
+//             </button>
+//             <ul>
+//                 {todos.map(todo => (
+//                     <li key={todo.id}>{todo.title}</li>
+//                 ))}
+//             </ul>
+//         </div>
+//     );
+// }
+
+// export default React.memo(Todolist);
+
+
+//forwardRef
+
