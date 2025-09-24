@@ -116,14 +116,35 @@
 
 //forwardRef
 
+// import React from 'react';
+// import A from './A';
+
+// function App() {
+//   return (
+//     <div className='border border-2 border-primary p-2 m-2'>
+//       <h1>ForwardRef Component</h1>
+//       <A></A>
+//     </div>
+//   )
+// }
+
+// export default App;
+
+
+//useCustom Hook
+
 import React from 'react';
-import A from './A';
+import Counter from './Counter';
 
 function App() {
+  window.localStorage.setItem("yourname", "Venky");
+  console.log(window.localStorage.getItem("age"));
   return (
     <div className='border border-2 border-primary p-2 m-2'>
-      <h1>ForwardRef Component</h1>
-      <A></A>
+      <h1>Custom Hook Component</h1>
+      <Counter ic={10} is={5} name="counter1"></Counter> 
+      {/* <Counter ic={20} is={8}></Counter> */}
+      <Counter ic={49} is={49} name="counter2"></Counter>
     </div>
   )
 }
